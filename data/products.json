@@ -1,0 +1,1932 @@
+[
+  {
+    "id": "20",
+    "title": "Áo thun cotton",
+    "price": "599.000",
+    "currency": "đ",
+    "category": "Áo",
+    "collection": "product",
+    "tags": [
+      "best seller", "Áo thun", "Thun", "Cotton"
+    ],
+    "images": [
+      "..\\images\\product11.png",
+      "..\\images\\product15.png",
+      "..\\images\\product16.png"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description": [
+      [
+        "Đơn giản"
+      ],
+      [
+        "Áo phông cơ bản làm từ chất liệu cotton dày, giữ dáng và mềm mại với hiệu ứng màu đào. Các chi tiết tạo nên sự khác biệt: kết cấu nhung mịn, logo in khối lượng lớn cùng tông màu ở mặt sau."
+      ],
+      [
+        "Kiểu dáng vừa vặn",
+        "Tay ngắn"
+      ],
+      [
+        "Nên giặt nhẹ ở nhiệt độ không quá 30°C."
+      ],
+      [
+        "Màu sắc: đen",
+        "Thành phần: 100% cotton",
+        "Xuất xứ: Thổ Nhĩ Kỳ"
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "21",
+    "title": "Quần kaki ống rộng",
+    "price": "699.000",
+    "currency": "đ",
+    "category": "Quần",
+    "collection": "product",
+    "tags": [
+      "best seller", "Quần kaki", "Kaki", "Quần ống rộng"
+    ],
+    "images": [
+      "..\\images\\product21.jpg",
+      "..\\images\\product22.jpg",
+      "..\\images\\product23.jpg",
+      "..\\images\\product24.jpg",
+      "..\\images\\product25.jpg"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "description": [
+      [
+        "Thoải mái"
+      ],
+      [
+        "Quần dài chấm đất và rất rộng, không hạn chế chuyển động. Được làm từ vải cotton kaki dày."
+      ],
+      [
+        "Cạp trễ","Cạp chun","Hai túi bên","Túi vá phía sau"
+      ],
+      [
+        "Nên đặt size nhỏ hơn size bạn thường mặc."
+      ],
+      [
+        "Màu sắc: kaki",
+        "Thành phần: 100% cotton",
+        "Xuất xứ: Thổ Nhĩ Kỳ"
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "22",
+    "title": "Áo khoác denim phủ nhung",
+    "price": "1.199.000",
+    "currency": "đ",
+    "category": "Áo",
+    "collection": "product",
+    "tags": [
+      "best seller", "Áo khoác", "Denim", "Áo khoác denim"
+    ],
+    "images": [
+      "..\\images\\product31.jpg",
+      "..\\images\\product32.jpg",
+      "..\\images\\product33.jpg",
+      "..\\images\\product34.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "description": [
+      [
+        "Xa hoa"
+      ],
+      [
+        "Chiếc áo khoác denim siêu bồng bềnh giữ được form dáng hoàn hảo và trông cực kỳ sang trọng nhờ lớp phủ nhung."
+      ],
+      [
+        "Dáng rộng rãi",
+        "Vai cực bồng bềnh",
+        "Chiều dài maxi",
+        "Tay áo dài kiểu chuối",
+        "Cổ áo Anh",
+        "Nút cài",
+        "Có lót áo"
+      ],
+      [
+        "Size S tương đương với size S của nam, dáng rộng."
+      ],
+      [
+        "Màu sắc: đỏ",
+        "Thành phần: 100% cotton",
+        "Xuất xứ: Thổ Nhĩ Kỳ"
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "23",
+    "title": "Quần Graphite Silly Modal",
+    "price": "699.000",
+    "currency": "đ",
+    "category": "Quần",
+    "collection": "product",
+    "tags": [
+      "best seller", "Quần", "Quần ống rộng", "Quần dài"
+    ],
+    "images": [
+      "..\\images\\product41.jpg",
+      "..\\images\\product42.jpg",
+      "..\\images\\product43.jpg",
+      "..\\images\\product44.jpg",
+      "..\\images\\product45.jpg",
+      "..\\images\\product46.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description": [
+      [
+        "Thoải mái"
+      ],
+      [
+        "Quần thể thao ống rộng làm từ chất liệu modal mỏng, mềm mại, bồng bềnh như lụa. Các nút ở mép chân cho phép bạn điều chỉnh độ rộng của chân."
+      ],
+      [
+        "Kiểu dáng rộng rãi",
+        "Cạp chun",
+        "Túi xẻ tà"
+      ],
+      [
+        "Kết cấu độc đáo cho phép bạn phối quần không chỉ vào ban ngày mà còn có thể mặc vào buổi tối - ví dụ, kết hợp với áo sơ mi cổ điển và giày lười hoặc giày cao gót."
+      ],
+      [
+        "Màu sắc: xám đậm",
+        "Thành phần: 49% polyester, 44% modal, 7% elastane",
+        "Xuất xứ: Thổ Nhĩ Kỳ"
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "1",
+    "title": "Chân váy denim xanh",
+    "price": "999.000",
+    "currency": "đ",
+    "category": "Chân váy",
+    "collection": "accessories",
+    "tags": [
+      "best seller", "Chân váy", "Denim", "Chân váy denim"
+    ],
+    "images": [
+      "..\\images\\accessories11.jpg",
+      "..\\images\\accessories12.jpg",
+      "..\\images\\accessories13.jpg",
+      "..\\images\\accessories14.jpg"
+    ],
+    "sizes": [
+      "M"
+    ],
+    "description": [
+      [
+        "Phù hợp với mọi kiểu phối đồ"
+      ],
+      [
+        "Kiểu dáng xòe bồng bềnh, viền bất đối xứng, đường viền thô và đường xẻ trong suốt là những trang phục thường thấy của các biểu tượng nhạc grunge thập niên 90 như Kurt và Courtney. Bạn có thể sử dụng nó đúng mục đích hoặc mặc như áo. Khóa ở đây là một chiếc thắt lưng, có độ rộng có thể dễ dàng điều chỉnh cho phù hợp với bất kỳ bộ phận nào trên cơ thể."
+      ],
+      [
+      ],
+      [
+      ],
+      [
+        "Màu sắc: xanh dương","Thành phần: 100% cotton","Xuất xứ: Thổ Nhĩ Kỳ"
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "2",
+    "title": "Chân váy Sarong bằng vải denim than chì",
+    "price": "999.000",
+    "currency": "đ",
+    "category": "Chân váy",
+    "collection": "accessories",
+    "tags": [
+      "best seller", "Chân váy", "Denim", "Chân váy denim"
+    ],
+    "images": [
+      "..\\images\\accessories21.jpg",
+      "..\\images\\accessories22.jpg"
+    ],
+    "sizes": [
+      "M"
+    ],
+    "description": [
+      [
+        "Táo bạo"
+      ],
+      [
+        "Chúng tôi đã tái hiện nó bằng chất liệu denim than chì. Phần còn lại vẫn giữ nguyên: phần đáy loe, không đối xứng, các cạnh thô và một chiếc thắt lưng dài có khóa tự động để điều chỉnh độ vừa vặn. Trông đặc biệt đẹp khi kết hợp với quần da cargo."
+      ],
+      [
+      ],
+      [
+      ],
+      [
+        "Màu sắc: đen",
+        "Thành phần: 100% cotton",
+        "Xuất xứ: Thổ Nhĩ Kỳ"
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "3",
+    "title": "Chân váy caro",
+    "price": "999.000",
+    "currency": "đ",
+    "category": "Chân váy",
+    "collection": "accessories",
+    "tags": [
+      "best seller", "Chân váy", "Chân váy caro"
+    ],
+    "images": [
+      "..\\images\\accessories31.jpg",
+      "..\\images\\accessories32.jpg",
+      "..\\images\\accessories33.jpg",
+      "..\\images\\accessories34.jpg"
+    ],
+    "sizes": [
+      "M"
+    ],
+    "description": [
+      [
+      ],
+      [
+        "Lấy cảm hứng từ chiếc áo sơ mi yêu thích của Kurt Cobain."
+      ],
+      [
+      ],
+      [
+        "Sản phẩm được làm từ vải nỉ kẻ caro và được cố định bằng dây đeo có thể điều chỉnh và khóa tự động. Bạn có thể mặc nó với hoặc không có quần, như một chiếc áo hoặc như một chiếc áo choàng - có rất nhiều lựa chọn, bạn chỉ cần đánh thức trí tưởng tượng của mình và bật những bản nhạc Nirvana để tạo nên tâm trạng."
+      ],
+      [
+        "Màu sắc: đỏ-xanh",
+        "Chất liệu: 50% cotton, 50% polyester",
+        "Xuất xứ: Thổ Nhĩ Kỳ"
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "4",
+    "title": "Chân váy Sarong kẻ caro",
+    "price": "999.000",
+    "currency": "đ",
+    "category": "Chân váy",
+    "collection": "accessories",
+    "tags": [
+      "best seller", "Chân váy", "Chân váy caro"
+    ],
+    "images": [
+      "..\\images\\accessories41.jpg",
+      "..\\images\\accessories42.jpg",
+      "..\\images\\accessories43.jpg",
+      "..\\images\\accessories44.jpg"
+    ],
+    "sizes": [
+      "M"
+    ],
+    "description": [
+      [
+        "Mô tả ngắn"
+      ],
+      [
+        "Mô tả chi tiết sản phẩm"
+      ],
+      [
+        "Đặc điểm"
+      ],
+      [
+        "Hướng dẫn sử dụng"
+      ],
+      [
+        "Thông tin khác"
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "5",
+    "title": "Quần Jeans Ống Tối Tái Chế",
+    "price": "799.000",
+    "currency": "đ",
+    "category": "Quần",
+    "collection": "denim",
+    "tags": [
+      "best seller", "Quần jeans", "Quần ống rộng"
+    ],
+    "images": [
+      "..\\images\\denim10.jpg",
+      "..\\images\\denim11.jpg",
+      "..\\images\\denim12.jpg",
+      "..\\images\\denim13.jpg",
+      "..\\images\\denim14.jpg",
+      "..\\images\\denim15.jpg",
+      "..\\images\\denim16.jpg"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "description": [
+      [
+      ],
+      [
+        "Chiếc quần jeans được nhiều người yêu thích hiện đã có thêm tông màu than chì mới, khiến chúng càng giống với Antwerp Six hơn. Mặt trước được cắt như thể chiếc quần jeans được may từ hai chiếc quần, với một chiếc được đặt chồng lên chiếc kia theo đường chéo."
+      ],
+      [
+      ],
+      [
+      ],
+      [
+        "Màu sắc: Đen",
+        "Thành phần: 100% cotton"
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "6",
+    "title": "Áo hoodie có khóa kéo bằng vải denim",
+    "price": "1.000.000",
+    "currency": "đ",
+    "category": "Áo",
+    "collection": "denim",
+    "tags": [
+      "best seller", "Áo hoodie", "Denim", "Áo khoác"
+    ],
+    "images": [
+      "..\\images\\denim20.jpg",
+      "..\\images\\denim21.jpg",
+      "..\\images\\denim22.jpg",
+      "..\\images\\denim23.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "description": [
+      [
+      ],
+      [
+        "Áo hoodie có khóa kéo đã quay trở lại từ những năm 2000 và chúng tôi rất vui mừng về điều đó. Mọi người từ Kendrick Lamar đến Kate Middleton đều mặc chúng."
+      ],
+      [
+      ],
+      [
+        "Chúng tôi đã tạo ra phiên bản của riêng mình bằng cách trộn vải nỉ xám rất mềm với lớp vải denim bên trong. Tay áo được bổ sung thêm dây rút đặc biệt để điều chỉnh độ dài và độ to của tay áo. Nó thực sự thoải mái và ấn tượng - đúng như bạn thích.\n"
+      ],
+      [
+        "Màu sắc: xám xanh",
+        "Thành phần: 100% cotton"
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "7",
+    "title": "Denim-collage",
+    "price": "1.499.000",
+    "currency": "đ",
+    "category": "Áo",
+    "collection": "denim",
+    "tags": [
+      "best seller", "Áo khoác", "Denim", "Áo khoác denim"
+    ],
+    "images": [
+      "..\\images\\denim30.jpg",
+      "..\\images\\denim31.jpg",
+      "..\\images\\denim32.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description": [
+      [
+        "Lấy cảm hứng từ chủ nghĩa hiện đại và tiên phong, dành cho những cuộc phiêu lưu."
+      ],
+      [
+        "Đằng sau mọi thử nghiệm với vải denim của chúng tôi đều ẩn chứa nghệ thuật. Khi thiết kế một chiếc áo khoác để kết hợp với quần jeans cắt dán, chúng tôi một lần nữa nhớ đến Picasso và Malevich - những chi tiết được cắt may khéo léo của chiếc áo khoác gợi nhớ đến trường phái lập thể và chủ nghĩa tối thượng. Màu tương phản là hai mặt của cùng một loại vải: mặt trước tối và mặt sau sáng. Mặc nhẹ sẽ mang lại cho sản phẩm vẻ cổ điển."
+      ],
+      [
+      ],
+      [
+        "Để có được sự vừa vặn cổ điển với dáng người phụ nữ, chúng tôi khuyên bạn nên chọn trang phục nhỏ hơn bình thường một cỡ. Sản phẩm có kích thước vừa vặn, phù hợp với nhu cầu sử dụng."
+      ],
+      [
+        "Màu sắc: xám xanh",
+        "Thành phần: 100% cotton",
+        "Xuất xứ: Thổ Nhĩ Kỳ"
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "8",
+    "title": "Áo sơ mi denim tay ngắn",
+    "price": "499.000",
+    "currency": "đ",
+    "category": "Áo",
+    "collection": "denim",
+    "tags": [
+      "best seller", "Áo sơ mi", "Denim", "Áo sơ mi denim"
+    ],
+    "images": [
+      "..\\images\\denim40.jpg",
+      "..\\images\\denim41.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "description": [
+      [
+      ],
+      [
+        "Chiếc áo sơ mi rộng thùng thình với tay ngắn là trang phục đường phố cổ điển. Sản phẩm của chúng tôi được làm từ vải denim cotton dày có khả năng giữ dáng hoàn hảo. Amy Winehouse rất thích những đôi giày này - cô mặc chúng với quần jean bó, và những đôi giày rộng nhất cô mặc như một chiếc váy, kết hợp với kiểu tóc tổ ong nổi tiếng trên đầu, bốt thô, giày thể thao hoặc giày ba lê. Đây chính xác là những gì bạn cần ở thành phố vào mùa hè."
+      ],
+      [
+      ],
+      [
+        "Để có được sự vừa vặn cổ điển với dáng người phụ nữ, chúng tôi khuyên bạn nên chọn trang phục nhỏ hơn bình thường một cỡ. Sản phẩm có kích thước vừa vặn, phù hợp với nhu cầu sử dụng."
+      ],
+      [
+        "Màu sắc: đen",
+        "Thành phần: 100% cotton",
+        "Xuất xứ: Thổ Nhĩ Kỳ"
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "9",
+    "title": "Áo khoác denim",
+    "price": "1.199.000",
+    "currency": "đ",
+    "category": "Áo",
+    "collection": "jacket",
+    "tags": [
+      "best seller", "Áo khoác", "Denim", "Áo khoác denim"
+    ],
+    "images": [
+      "..\\images\\jacket11.jpg",
+      "..\\images\\jacket12.jpg",
+      "..\\images\\jacket13.jpg"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "description": [
+      [
+        "Một chiếc áo khoác giống hệt trong tủ đồ của Lenny Kravitz - bạn cũng cần một chiếc"
+      ],
+      [
+        "Chúng tôi lần đầu tiên bước vào lãnh địa của những món đồ cổ điển - chúng tôi đã thêm một chiếc áo khoác vào bộ sưu tập, nhưng không phải từ vải vest mà từ vải denim có hiệu ứng xuống cấp mịn màng. Nhà thiết kế Mahmut Ağac của chúng tôi có nhiều kinh nghiệm trong việc tạo ra những kiệt tác thời trang cao cấp, và ông đã áp dụng chúng một cách rất vui vẻ. Mặc nó với áo phông trắng, áo ba lỗ, áo crop top hoặc chỉ để ngực trần như Lenny Kravitz."
+      ],
+      [
+      ],
+      [
+        "Để có được sự vừa vặn cổ điển với dáng người phụ nữ, chúng tôi khuyên bạn nên chọn trang phục nhỏ hơn bình thường một cỡ. Sản phẩm có kích thước vừa vặn, phù hợp với nhu cầu sử dụng."
+      ],
+      [
+        "Màu sắc: xanh và trắng",
+        "Thành phần: 100% cotton",
+        "Xuất xứ: Thổ Nhĩ Kỳ"
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "10",
+    "title": "Quần Biker da Nappa",
+    "price": "1.199.000",
+    "currency": "đ",
+    "category": "Quần",
+    "collection": "leather",
+    "tags": [
+      "best seller", "Quần biker", "Da nappa", "Quần da"
+    ],
+    "images": [
+      "..\\images\\leather11.jpg",
+      "..\\images\\leather12.jpg",
+      "..\\images\\leather13.jpg",
+      "..\\images\\leather14.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description": [
+      [
+        "Quần dài lấy cảm hứng từ phong cách xe máy."
+      ],
+      [
+        "Với chiếc quần dài này, bạn có thể đạp xe đường dài hoặc tham gia hàng ngàn bữa tiệc - da Nappa chính hãng sẵn sàng cho mọi cuộc phiêu lưu."
+      ],
+      [
+        "Kiểu dáng thẳng với đường may chéo",
+        "Năm túi",
+        "Đường xẻ thắt lưng có đinh tán"
+      ],
+      [
+      ],
+      [
+        "Màu sắc: đen",
+        "Chất liệu: Da",
+        "Thành phần: 100% da",
+        "Xuất xứ: Thổ Nhĩ Kỳ"
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "11",
+    "title": "Áo khoác da Nappa dành cho dân biker",
+    "price": "1.399.000",
+    "currency": "đ",
+    "category": "Áo",
+    "collection": "leather",
+    "tags": [
+      "best seller", "Áo khoác biker", "Da nappa", "Áo khoác da"
+    ],
+    "images": [
+      "..\\images\\leather21.jpg",
+      "..\\images\\leather23.jpg"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description": [
+      [
+        "Chiếc áo khoác da hoàn hảo, giống như của Bono và Dave Gahan. Chúng tôi đã chọn da Nappa mịn, mềm như bơ."
+      ],
+      [
+        "Chúng tôi đã bổ sung cho chiếc áo khoác này một chiếc mũ trùm đầu có thể tháo rời làm bằng vải modal mềm mại. Kết quả là một sản phẩm dành cho những ngôi sao nhạc rock thực thụ muốn ẩn danh."
+      ],
+      [
+        "Kiểu dáng xe máy cổ điển",
+        "Điểm nhấn ở vai",
+        "Khóa kéo ngang ngực như một chiếc áo khoác biker thực thụ",
+        "Thắt lưng dọc theo mép dưới"
+      ],
+      [
+        "Hướng dẫn sử dụng"
+      ],
+      [
+        "Màu sắc: đen",
+        "Chất liệu: Da",
+        "Thành phần: vỏ - 100% da nappa, lớp lót - 100% acetate",
+        "Xuất xứ: Thổ Nhĩ Kỳ"
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "12",
+    "title": "Áo khoác dài chấm đất làm bằng da Nappa",
+    "price": "2.999.000",
+    "currency": "đ",
+    "category": "Áo",
+    "collection": "leather",
+    "tags": [
+      "best seller", "Áo khoác dài", "Da nappa", "Áo khoác da"
+    ],
+    "images": [
+      "..\\images\\leather31.jpg",
+      "..\\images\\leather32.jpg",
+      "..\\images\\leather33.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "description": [
+      [
+      ],
+      [
+        "Tất cả những ai thấy áo khoác màu be trông phản cảm vào mùa thu (có quá nhiều áo khoác màu be trên phố), hãy chú ý đến chiếc áo khoác da của chúng tôi. Kiểu dáng thẳng, màu đen, vai nhấn và chiều dài gần chạm đất là sự kết hợp hoàn hảo giữa các yếu tố truyền thống và táo bạo. Chiếc áo khoác được làm từ da Nappa mềm mại và bền bỉ, có thể sử dụng mãi mãi, vì vậy bạn có thể truyền lại cho thế hệ tiếp theo. May mắn thay, những thứ như vậy không bao giờ lỗi mốt."
+      ],
+      [
+      ],
+      [
+        "Để có được sự vừa vặn cổ điển với dáng người phụ nữ, chúng tôi khuyên bạn nên chọn trang phục nhỏ hơn bình thường một cỡ. Sản phẩm có kích thước vừa vặn, phù hợp với nhu cầu sử dụng."
+      ],
+      [
+        "Màu sắc: đen",
+        "Thành phần: 100% da nappa",
+        "Lớp lót: 100% acetate",
+        "Xuất xứ: Thổ Nhĩ Kỳ"
+
+
+
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "13",
+    "title": "Áo khoác bomber da Nappa có họa tiết xếp li",
+    "price": "1.199.000",
+    "currency": "đ",
+    "category": "Áo",
+    "collection": "leather",
+    "tags": [
+      "best seller", "Áo khoác bomber", "Da nappa", "Áo khoác da"
+    ],
+    "images": [
+      "..\\images\\leather41.jpg",
+      "..\\images\\leather42.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "description": [
+      [
+      ],
+      [
+        "Chiếc áo khoác bomber này mềm mại như một chiếc bánh sừng bò mới nướng và được chế tác từ loại da Nappa đặc trưng của chúng tôi - mịn màng hoàn hảo, mềm mại khi chạm vào và cực kỳ bền. Những nếp gấp ở mặt sau và tay áo tạo cho chiếc áo khoác độ phồng rất hấp dẫn, trong khi màu đen than cùng họa tiết hình học trên ngực khiến nó giống như phong cách cyberpunk. Nhân vật K của Ryan Gosling trong Blade Runner 2049, hay tên tài xế tàn bạo trong Drive đều có thể mặc chiếc áo khoác phi công như thế này, và bạn cũng vậy."
+      ],
+      [
+      ],
+      [
+        "Để có được sự vừa vặn cổ điển với dáng người phụ nữ, chúng tôi khuyên bạn nên chọn trang phục nhỏ hơn bình thường một cỡ. Sản phẩm có kích thước vừa vặn, phù hợp với nhu cầu sử dụng."
+      ],
+      [
+        "Màu sắc: đen",
+        "Thành phần: 100% da nappa",
+        "Lớp lót: 100% acetate",
+        "Ruột: 100% polyester",
+        "Xuất xứ: Thổ Nhĩ Kỳ"
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "14",
+    "title": "Quần Cargo da Nappa",
+    "price": "1.499.000",
+    "currency": "đ",
+    "category": "Quần",
+    "collection": "leather",
+    "tags": [
+      "best seller", "Quần cargo", "Da nappa", "Quần da"
+    ],
+    "images": [
+      "..\\images\\leather51.jpg",
+      "..\\images\\leather52.jpg",
+      "..\\images\\leather53.jpg",
+      "..\\images\\leather54.jpg",
+      "..\\images\\leather55.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "description": [
+      [
+      ],
+      [
+        "Chiếc quần cargo này được làm từ da Nappa mềm mại nhưng bền bỉ, có thể sử dụng trong nhiều thập kỷ—thật tuyệt khi kiểu dáng này không bao giờ lỗi mốt. Đặc điểm chính của chúng là các đường may tương phản, có tác dụng nhấn mạnh cấu trúc của sản phẩm. Và ưu điểm chính là túi rộng rãi, bạn có thể đựng nhiều vật dụng nhỏ. Dành cho những người yêu thích hình bóng kiến \u200B\u200Btrúc, phong cách grunge nhẹ nhàng và rảnh tay."
+      ],
+      [
+        "Đặc điểm"
+      ],
+      [
+        "Để có được sự vừa vặn cổ điển với dáng người phụ nữ, chúng tôi khuyên bạn nên chọn trang phục nhỏ hơn bình thường một cỡ. Sản phẩm có kích thước vừa vặn, phù hợp với nhu cầu sử dụng."
+      ],
+      [
+        "Màu sắc: đen",
+        "Thành phần: 100% da nappa",
+        "Xuất xứ: Thổ Nhĩ Kỳ"
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "15",
+    "title": "Áo khoác sơ mi da Nappa",
+    "price": "999.000",
+    "currency": "đ",
+    "category": "Áo",
+    "collection": "leather",
+    "tags": [
+      "best seller", "Áo khoác sơ mi", "Da nappa", "Áo khoác da"
+    ],
+    "images": [
+      "..\\images\\leather61.jpg",
+      "..\\images\\leather62.jpg",
+      "..\\images\\leather63.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "description": [
+      [
+      ],
+      [
+        "Chiếc áo khoác sơ mi này được làm từ da Nappa dày, nếu được chăm sóc đúng cách, có thể sử dụng được trong nhiều năm. Kiểu dáng đơn giản đủ để thay thế chiếc áo khoác da mà Julia Roberts mặc trong Notting Hill. Đường may trang trí trên tay áo mô phỏng các nếp gấp và làm cho sản phẩm trở nên đẹp mắt hơn. Vẻ đẹp của chủ nghĩa tối giản nằm ở những chi tiết tinh tế như vậy.\n"
+      ],
+      [
+      ],
+      [
+      ],
+      [
+        "Màu sắc: đen",
+        "Chất liệu: Da",
+        "Thành phần: 100% da nappa",
+        "Xuất xứ: Thổ Nhĩ Kỳ"
+
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "17",
+    "title": "Áo khoác bomber bằng nylon có họa tiết xếp nếp",
+    "price": "1.599.000",
+    "currency": "đ",
+    "category": "Áo",
+    "collection": "nylon",
+    "tags": [
+      "best seller", "Áo khoác bomber", "Nylon", "Áo khoác"
+    ],
+    "images": [
+      "..\\images\\nylon11.jpg",
+      "..\\images\\nylon12.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "description": [
+      [
+      ],
+      [
+        "Hóa ra, khi bạn kết hợp phong cách thời trang đường phố cá tính với sự thanh lịch truyền thống, bạn sẽ có được một sản phẩm vừa đẹp vừa tiện dụng - áo khoác bomber của chúng tôi. Khối lượng phóng đại, các nếp gấp đặc biệt trên tay áo và một chiếc khóa kéo dày được gói gọn trong hình bóng của chiếc áo khoác cổ điển trong tủ đồ của Kendall Roy, cùng với nhiều đặc điểm khác, nó giữ được phom dáng, điều mà không phải món đồ bằng nylon nào cũng làm được. Nghe có vẻ lạ nhưng trông rất thú vị và phù hợp với nhiều tình huống khác nhau."
+      ],
+      [
+      ],
+      [
+      ],
+      [
+
+
+        "Màu sắc: đen",
+        "Thành phần: 100% nylon",
+        "Lớp lót: 100% acetate",
+        "Ruột: 100% polyester",
+        "Xuất xứ: Thổ Nhĩ Kỳ"
+
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "18",
+    "title": "Áo khoác bomber bằng nylon có họa tiết xếp li",
+    "price": "1.299.000",
+    "currency": "đ",
+    "category": "Áo",
+    "collection": "nylon",
+    "tags": [
+      "best seller", "Áo khoác bomber", "Nylon", "Áo khoác"
+    ],
+    "images": [
+      "..\\images\\nylon21.jpg",
+      "..\\images\\nylon22.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "description": [
+      [
+      ],
+      [
+        "Chiếc áo khoác bomber này mềm mại như một chiếc bánh và chắc chắn sẽ trở thành chiếc áo yêu thích của bạn. Được làm bằng vải nylon dày, không sợ mưa hay bùn lầy. Kiểu dáng khá cổ điển, nhưng nhờ vào các chi tiết chèn có kết cấu, trông nó biểu cảm hơn. Nó phù hợp với mọi dáng người và có thể kết hợp với mọi thứ, vì vậy bạn có thể chia sẻ áo khoác phi công với người yêu và thay phiên nhau mặc, giống như những người lãng mạn thực sự."
+      ],
+      [
+      ],
+      [
+        "Để có được sự vừa vặn cổ điển với dáng người phụ nữ, chúng tôi khuyên bạn nên chọn trang phục nhỏ hơn bình thường một cỡ. Sản phẩm có kích thước vừa vặn, phù hợp với nhu cầu sử dụng."
+      ],
+      [
+
+
+        "Màu sắc: đen",
+        "Thành phần: 100% nylon",
+        "Lớp lót: 100% acetate",
+        "Ruột: 100% polyester",
+        "Xuất xứ: Thổ Nhĩ Kỳ"
+
+
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "16",
+    "title": "Áo khoác Bomber Nylon",
+    "price": "1.199.000",
+    "currency": "đ",
+    "category": "Áo",
+    "collection": "nylon",
+    "tags": [
+      "best seller", "Áo khoác bomber", "Nylon", "Áo khoác"
+    ],
+    "images": [
+      "..\\images\\nylon31.jpg",
+      "..\\images\\nylon32.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description": [
+      [
+      ],
+      [
+        " Chúng ta hoài niệm về những chiếc áo gió thể thao có khóa kéo của những năm 90. Phiên bản của chúng tôi được làm từ vải nylon đen tuyền, có cảm giác như lụa và có độ bóng đẹp. Với cổ áo cao, tay áo rộng và chun bền ở viền và cổ tay, chiếc áo khoác bomber này hấp dẫn từ mọi góc nhìn. Chúng ta có thể tưởng tượng ra hình ảnh ca sĩ chính của nhóm a-ha, Michael Hutchence hay James Bond - một chiếc áo khoác, áo phông trắng, quần jean, xe máy và nhiều cuộc phiêu lưu phía trước."
+      ],
+      [
+      ],
+      [
+      ],
+      [
+
+        "Màu sắc: đen",
+        "Thành phần: 100% polyester"
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "19",
+    "title": "Quần dài bằng nylon",
+    "price": "1.199.000",
+    "currency": "đ",
+    "category": "Quần",
+    "collection": "pants",
+    "tags": [
+      "best seller"
+    ],
+    "images": [
+      "..\\images\\pants11.jpg",
+      "..\\images\\pants12.jpg",
+      "..\\images\\pants13.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description": [
+      [
+        "Mô tả ngắn"
+      ],
+      [
+        "Mô tả chi tiết sản phẩm"
+      ],
+      [
+        "Đặc điểm"
+      ],
+      [
+        "Hướng dẫn sử dụng"
+      ],
+      [
+        "Thông tin khác"
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+
+{
+  "id": "24",
+  "title": "Áo Nỉ Cổ Cao Khóa Kéo Oversize",
+  "price": "450.000",
+  "currency": "đ",
+  "category": "Áo",
+  "collection": "product",
+  "tags": [
+    "best seller"
+  ],
+  "images": [
+    "..\\images\\product51.jpg",
+    "..\\images\\product52.jpg",
+    "..\\images\\product53.jpg",
+    "..\\images\\product54.jpg",
+    "..\\images\\product55.jpg",
+    "..\\images\\product56.jpg"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": [
+    [
+      "Áo nỉ cổ cao khóa kéo dáng rộng mang phong cách hiện đại, trẻ trung và cực kỳ thoải mái."
+    ],
+    [
+      "Thiết kế oversize thời trang giúp người mặc trông phóng khoáng nhưng vẫn giữ được sự gọn gàng nhờ phần cổ cao có khóa kéo half-zip. Chất nỉ dày dặn, mềm mại, giữ ấm tốt mà không gây bí. Dễ phối với quần jogger, quần thun, jean hoặc quần ống rộng để tạo nên những outfit năng động và phong cách."
+    ],
+    [
+      "• Form oversize thoải mái\n• Cổ cao khóa kéo half-zip phong cách\n• Tay dài bo nhẹ ở cổ tay\n• Chất nỉ mềm, mịn, giữ ấm tốt\n• Phối được với nhiều kiểu trang phục"
+    ],
+    [
+      "• Giặt máy ở chế độ nhẹ hoặc giặt tay để giữ chất vải\n• Không sử dụng thuốc tẩy\n• Là ủi ở nhiệt độ thấp, tránh để trực tiếp lên dây khóa\n• Phơi trong bóng râm để giữ màu bền lâu"
+    ],
+    [
+      "Màu sắc: Xám khói\nChất liệu: Nỉ cao cấp (Cotton + Polyester)\nXuất xứ: Việt Nam\nThích hợp: Thu – Đông, thời tiết mát"
+    ],
+    [
+      "Màu sắc: đen", 
+      "Thành phần: 100% Nỉ Bông",
+      "Xuất xứ: Thổ Nhĩ Kỳ"
+      ]
+  ],
+  "available": true,
+  "actions": {
+    "addToCart": true,
+    "addToWishlist": true
+  }
+},
+{
+  "id": "25",
+  "title": "Áo Khoác Overcoat Đen Dáng Rộng",
+  "price": "350.000",
+  "currency": "đ",
+  "category": "Áo",
+  "collection": "product",
+  "tags": [
+    "best seller"
+  ],
+  "images": [
+      "..\\images\\product61.jpg",
+      "..\\images\\product62.jpg",
+      "..\\images\\product63.jpg",
+      "..\\images\\product64.jpg",
+      "..\\images\\product65.jpg",
+      "..\\images\\product66.jpg",
+      "..\\images\\product67.jpg"
+  ],
+  "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+  ],
+  "description": [
+    [
+      "Chiếc overcoat đen dáng rộng mang phong cách tối giản nhưng đầy sang trọng."
+    ],
+    [
+      "Áo khoác overcoat dài màu đen với form rộng hiện đại, lấy cảm hứng từ thời trang high-fashion. Thiết kế cổ dựng mạnh mẽ, tay áo phồng rộng và chất vải mềm giúp áo đứng form nhưng vẫn tạo độ rũ tự nhiên. Phù hợp cho những outfit tối giản, sang nhưng không cầu kỳ."
+    ],
+    [
+      "• Dáng dài suông rộng\n• Cổ dựng thời thượng\n• Tay phồng nhẹ tạo hiệu ứng thời trang\n• Hai túi bên tiện dụng\n• Dễ phối với quần ống rộng, áo len hoặc boots"
+    ],
+    [
+      "• Giặt khô là tốt nhất\n• Nếu giặt máy: để chế độ nhẹ, lộn trái áo\n• Không dùng chất tẩy mạnh\n• Bảo quản ở nơi khô thoáng, treo bằng móc bản to"
+    ],
+    [
+      "Màu sắc: Đen\nChất liệu: Polyester pha Rayon\nXuất xứ: Việt Nam\nThích hợp: Thu – Đông, thời tiết mát/lạnh"
+    ],
+    [
+        "Màu sắc: đen",
+        "Thành phần: 100% Nỉ Bông",
+        "Xuất xứ: Thổ Nhĩ Kỳ"
+      ]
+  ],
+  "available": true,
+  "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+  }
+},
+{
+  "id": "26",
+  "title": "Áo Khoác Dáng Dài Đen High-End",
+  "price": "949.000",
+  "currency": "đ",
+  "category": "Áo",
+  "collection": "product",
+  "tags": [
+    "best seller"
+  ],
+  "images": [
+    "..\\images\\product71.jpg",
+    "..\\images\\product72.jpg",
+    "..\\images\\product73.jpg",
+    "..\\images\\product74.jpg",
+    "..\\images\\product75.jpg",
+    "..\\images\\product76.jpg"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": [
+    [
+      "Một chiếc áo khoác dáng dài sang trọng, tối giản, mang phong cách high-end hiện đại."
+    ],
+    [
+      "Áo khoác form dài màu đen được thiết kế theo phong cách tối giản tinh tế. Phom rộng nhẹ, cổ dựng thời thượng và chất liệu mềm mịn tạo nên vẻ sang trọng, phù hợp cả đi làm lẫn đi chơi. Các đường may sắc nét giúp tổng thể thanh thoát và đẳng cấp."
+    ],
+    [
+      "• Dáng dài thẳng sang trọng\n• Cổ dựng cá tính\n• Chất liệu mềm mịn, giữ form tốt\n• Phù hợp đi làm, dự sự kiện, dạo phố\n• Dễ phối với quần jean, chân váy hoặc boots"
+    ],
+    [
+      "• Giặt khô để giữ form tốt nhất\n• Tránh tiếp xúc với nguồn nhiệt cao\n• Treo trên móc bản to để không làm hằn vai\n• Không sử dụng chất tẩy mạnh"
+    ],
+    [
+      "Màu sắc: Đen\nChất liệu: Polyester cao cấp pha Rayon\nXuất xứ: Việt Nam\nPhù hợp thời tiết thu – đông"
+    ],
+    [
+      "Màu sắc: Xám",
+      "Thành phần: 100% nỉ bông",
+      "Xuất xứ: Thổ Nhĩ Kỳ"
+      ]
+  ],
+  "available": true,
+  "actions": {
+    "addToCart": true,
+    "addToWishlist": true
+  }
+},
+
+  {
+    "id": "28",
+    "title": "Quần ống loe bằng da Nappa",
+    "price": "1.899.000",
+    "currency": "đ",
+    "category": "Quần",
+    "collection": "queen",
+    "tags": [
+      "best seller", "Quần ống loe", "Da nappa", "Quần da"
+    ],
+    "images": [
+      "..\\images\\queen11.jpg",
+      "..\\images\\queen12.jpg",
+      "..\\images\\queen13.jpg",
+      "..\\images\\queen14.jpg",
+      "..\\images\\queen15.jpg",
+      "..\\images\\queen16.jpg",
+      "..\\images\\queen17.jpg"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "description": [
+      [
+      ],
+      [
+        "Chắc chắn bạn chưa bao giờ sở hữu chiếc quần như thế này. Chúng được làm từ những miếng da chéo, ôm vừa vặn ở phía trên và xòe ra một cách ấn tượng từ đầu gối. Bạn có thể tăng thêm sự ấn tượng bằng cách mở khóa kéo trang trí."
+      ],
+      [
+
+
+        "Cạp vừa",
+        "Đai thắt lưng có nút",
+        "Năm túi",
+        "Lớp lót mềm"
+      ],
+      [
+        "Da khá dày nhưng mềm mại và đàn hồi. Chỉ dành cho nhân vật chính và lối thoát đặc biệt."
+      ],
+      [
+
+
+        "Màu sắc: đen",
+        "Thành phần: 100% da",
+        "Xuất xứ: Thổ Nhĩ Kỳ"
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "29",
+    "title": "Áo khoác denim thô có lỗ xỏ dây",
+    "price": "1.199.000",
+    "currency": "đ",
+    "category": "Áo",
+    "collection": "queen",
+    "tags": [
+      "best seller", "Áo khoác denim", "Áo khoác"
+    ],
+    "images": [
+      "..\\images\\queen21.jpg",
+      "..\\images\\queen22.jpg",
+      "..\\images\\queen23.jpg",
+      "..\\images\\queen24.jpg",
+      "..\\images\\queen25.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "description": [
+      [
+      ],
+      [
+        "Một chiếc áo khoác rộng thùng thình, như thể nó được may từ vai của một người đàn ông. Chúng tôi đã chọn loại vải denim thô đặc biệt - dày, chưa qua xử lý, giữ nguyên tông màu xanh đậm quý phái. Và họ rải rác những lỗ kim loại khắp nơi, gợi nhớ đến phong cách punk và retrofuturism."
+      ],
+      [
+
+        "Kiểu dáng rộng rãi",
+        "Bốn túi - túi vá ở ngực và túi trong ở hai bên",
+        "Tay áo dài",
+        "Phụ kiện có thương hiệu"
+
+      ],
+      [
+        "Sản phẩm thoải mái và đa năng nhất trong bộ sưu tập - sẽ làm đa dạng hóa trang phục ban ngày điềm tĩnh và tăng thêm nét nổi loạn cho trang phục buổi tối."
+      ],
+      [
+        "Màu sắc: xanh đậm",
+        "Thành phần: 100% cotton",
+        "Xuất xứ: Thổ Nhĩ Kỳ"
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "30",
+    "title": "Quần jeans thô có lỗ xỏ dây",
+    "price": "1.399.000",
+    "currency": "đ",
+    "category": "Quần",
+    "collection": "queen",
+    "tags": [
+      "best seller", "Quần jeans", "Quần denim"
+    ],
+    "images": [
+      "..\\images\\queen31.jpg",
+      "..\\images\\queen32.jpg",
+      "..\\images\\queen33.jpg",
+      "..\\images\\queen34.jpg",
+      "..\\images\\queen35.jpg"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "description": [
+      [
+      ],
+      [
+        "Nếu có thứ gì đó gọi là quần jeans mặc buổi tối thì đây chính là nó. Được làm từ vải denim thô dày không có bất kỳ đường hoàn thiện nào và rải rác những lỗ kim loại lớn - càng thấp, càng nhiều đinh tán."
+      ],
+      [
+        "Cạp cao",
+        "Xòe từ đầu gối",
+        "5 túi",
+        "Viền quần chưa hoàn thiện"
+      ],
+      [
+        "Chúng tôi khuyên bạn nên mặc với đồ lót màu da vì lỗ xỏ dây quần trong suốt. Bạn có thể thêm một chiếc áo len hoặc kết hợp một bộ đồ với một chiếc quần jeans Raw."
+      ],
+      [
+        "Màu sắc: xanh đậm",
+        "Thành phần: 100% cotton",
+        "Xuất xứ: Thổ Nhĩ Kỳ"
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "31",
+    "title": "Áo corset da Nappa ",
+    "price": "1.199.000",
+    "currency": "đ",
+    "category": "Áo",
+    "collection": "queen",
+    "tags": [
+      "best seller", "Áo corset", "Da nappa", "Áo corset da"
+    ],
+    "images": [
+      "..\\images\\queen41.jpg",
+      "..\\images\\queen42.jpg",
+      "..\\images\\queen43.jpg",
+      "..\\images\\queen44.jpg",
+      "..\\images\\queen45.jpg",
+      "..\\images\\queen46.jpg",
+      "..\\images\\queen47.jpg"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M"
+    ],
+    "description": [
+      [
+      ],
+      [
+        "Áo corset bó bằng da mịn. Chúng tôi đã loại bỏ xương để bạn cảm thấy thoải mái hơn - chỉ có các xương dọc được đệm, nhưng bạn hầu như không cảm thấy chúng. Hình dạng được duy trì nhờ vào mật độ của vật liệu.\n"
+      ],
+      [
+
+        "Kiểu dáng ngắn",
+        "Cúp ngực vừa",
+        "Khóa kéo phía sau"
+      ],
+      [
+        "Thích hợp để mặc nhiều lớp bên ngoài áo dài tay và áo sơ mi. Nhưng bạn cũng có thể mặc nó như một chiếc áo nếu muốn"
+      ],
+      [
+
+        "Màu sắc: đen",
+        "Thành phần: 100% da",
+        "Xuất xứ: Thổ Nhĩ Kỳ"
+
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "32",
+    "title": "Áo khoác thô có lỗ xỏ dây",
+    "price": "1.499.000",
+    "currency": "đ",
+    "category": "Áo",
+    "collection": "queen",
+    "tags": [
+      "best seller", "Áo khoác thô", "Áo khoác"
+    ],
+    "images": [
+      "..\\images\\queen51.jpg",
+      "..\\images\\queen52.jpg",
+      "..\\images\\queen53.jpg",
+      "..\\images\\queen54.jpg",
+      "..\\images\\queen55.jpg",
+      "..\\images\\queen56.jpg",
+      "..\\images\\queen57.jpg",
+      "..\\images\\queen58.jpg"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "description": [
+      [
+      ],
+      [
+        "Áo khoác denim mỏng làm từ vải denim thô - một loại vải dày, chưa qua xử lý, vẫn giữ được màu xanh đậm. Kiểu dáng có khóa kéo gợi nhớ đến áo khoác mô tô, trong khi lỗ xỏ dây lớn gợi nhớ đến phong cách retrofuturism của thập niên 1960.\n"
+      ],
+      [
+
+        "Ôm sát",
+        "Túi bên hông",
+        "Vai nhấn",
+        "Cổ đứng",
+        "Tay dài có bèo nhún có thể giấu đi bằng cách kéo khóa kéo. Mặc không cài"
+      ],
+      [
+        "Cúc để có tay dài mỏng vào ban ngày và cài cúc hoàn toàn để có chiếc áo theo phong cách avant-garde vào buổi tối. Bạn có thể hoàn thiện bộ trang phục bằng cách thêm quần jeans có lỗ xỏ dây."
+      ],
+      [
+        "Màu sắc: xanh đậm",
+        "Thành phần: 100% cotton",
+        "Xuất xứ: Thổ Nhĩ Kỳ"
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "33",
+    "title": "Váy nàng tiên cá",
+    "price": "1.599.000",
+    "currency": "đ",
+    "category": "Váy",
+    "collection": "queen",
+    "tags": [
+      "best seller", "Váy nàng tiên cá", "Váy da"
+    ],
+    "images": [
+      "..\\images\\queen61.jpg",
+      "..\\images\\queen62.jpg",
+      "..\\images\\queen63.jpg",
+      "..\\images\\queen64.jpg",
+      "..\\images\\queen65.jpg",
+      "..\\images\\queen66.jpg",
+      "..\\images\\queen67.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M"
+
+    ],
+    "description": [
+      [
+      ],
+      [
+        "Váy nàng tiên cá Gothic - quyến rũ nhưng đồng thời cũng rất thoải mái. Được làm từ chất liệu mềm mại, đàn hồi, ôm sát cơ thể một cách nhẹ nhàng. Những nếp gấp dọc theo chiều dài làm nổi bật những đường cong, và phần đuôi váy tăng thêm nét ấn tượng cho diện mạo."
+      ],
+      [
+
+        "Kiểu dáng ôm sát",
+        "Tay dài",
+        "Cổ chữ V",
+        "Chất liệu mỏng và hơi xuyên thấu nên chúng tôi khuyên bạn nên mặc đồ lót liền mạch",
+        "Khóa kéo ẩn ở phía sau"
+      ],
+      [
+        "Chiếc váy này tạo nên ấn tượng mà không làm mất sự chú ý của mọi người."
+      ],
+      [
+        "Màu sắc: đen",
+        "Thành phần: 55% polyamide 45% lycra",
+        "Xuất xứ: Nga"
+      ]
+    ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "34",
+    "title": "Áo Hoodie Xám Lót Flannel",
+    "price": "1.450.000",
+    "currency": "đ",
+    "category": "Danh mục mẫu",
+    "collection": "shirt",
+    "tags": [
+      "best seller"
+    ],
+    "images": [
+      "..\\images\\shirt11.jpg",
+      "..\\images\\shirt12.jpg",
+      "..\\images\\shirt13.jpg",
+      "..\\images\\shirt14.jpg",
+      "..\\images\\shirt15.jpg",
+      "..\\images\\shirt16.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+  "description": [
+      [
+          "Chiếc hoodie xám phối lót flannel mang đến cảm giác ấm áp, thoải mái nhưng vẫn giữ được sự thanh lịch và hiện đại."
+      ],
+      [
+          "Thiết kế form rộng, dây rút tiện dụng và lớp lót caro tạo điểm nhấn giúp sản phẩm trở nên khác biệt, dễ phối với nhiều phong cách. Chất liệu nỉ dày dặn giữ nhiệt tốt, phù hợp cho cả nam và nữ."
+      ],
+      [
+          "- Chất nỉ cotton dày, mềm mại\n- Lót flannel caro chống kích ứng\n- Form rộng thoải mái\n- Thiết kế mũ kèm dây rút\n- Phù hợp thời tiết thu–đông"
+      ],
+      [
+          "Giặt ở chế độ nhẹ, tránh dùng chất tẩy mạnh. Lộn trái sản phẩm khi giặt để giữ màu và bề mặt vải bền hơn."
+      ],
+      [
+          "Màu sắc: Xám\nChất liệu: Cotton + Flannel\nXuất xứ: Việt Nam"
+      ]
+  ],
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+    "id": "35",
+    "title": "Áo sơ mi cam cổ bẻ",
+    "price": "1.099.000",
+    "currency": "đ",
+    "category": "Danh mục mẫu",
+    "collection": "shirt",
+    "tags": [
+      "best seller"
+    ],
+    "images": [
+      "..\\images\\shirt21.jpg",
+      "..\\images\\shirt22.jpg",
+      "..\\images\\shirt23.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description": [
+    [
+        "Áo sơ mi cam form rộng mang phong cách tối giản nhưng tinh tế, phù hợp cả đi làm lẫn dạo phố."
+    ],
+    [
+        "Chất liệu cotton mềm mại, thoáng khí kết hợp thiết kế cổ bẻ cổ điển giúp người mặc cảm thấy dễ chịu suốt cả ngày. Form rộng che khuyết điểm tốt và tạo dáng thanh thoát."
+    ],
+    [
+        "- Tông cam đất sang trọng\n- Vải cotton mềm, ít nhăn\n- Form rộng thoải mái\n- Túi ngực tinh tế\n- Phối được với nhiều phong cách"
+    ],
+    [
+        "Ưu tiên giặt tay hoặc giặt máy chế độ nhẹ. Ủi ở nhiệt độ thấp để giữ form dáng chuẩn."
+    ],
+    [
+        "Màu sắc: Cam đất\nChất liệu: 100% cotton\nXuất xứ: Hàn Quốc"
+    ]
+    ],
+
+    "available": true,
+    "actions": {
+      "addToCart": true,
+      "addToWishlist": true
+    }
+  },
+  {
+  "id": "36",
+  "title": "Quần denim nữ ống đứng túi hộp",
+  "price": "799.000",
+  "currency": "đ",
+  "category": "Quần",
+  "collection": "denim",
+  "tags": ["Quần jeans", "Ống đứng", "Túi hộp"],
+  "images": [
+    "..\\images\\gen-h-Quần Denim Nữ Túi Hộp Trước Ống Đứng Form Straight.jpg",
+    "..\\images\\gen-h-Quần Denim Nữ Túi Hộp Trước Ống Đứng Form Straight1.jpg",
+    "..\\images\\gen-h-Quần Denim Nữ Túi Hộp Trước Ống Đứng Form Straight2.jpg",
+    "..\\images\\gen-h-Quần Denim Nữ Túi Hộp Trước Ống Đứng Form Straight3.jpg"
+
+  ],
+  "sizes": ["S", "M", "L", "XL"],
+  "description": [
+    ["Thanh lịch – dễ phối"],
+    [
+      "Quần denim ống đứng với chi tiết túi hộp mặt trước tạo điểm nhấn và mang lại vẻ cá tính nhưng vẫn tinh tế. Chất vải denim mềm nhưng đứng form, phù hợp mặc đi làm hoặc đi chơi."
+    ],
+    ["Cạp vừa", "Ống đứng chuẩn", "Hai túi hộp phía trước"],
+    ["Giặt nhẹ ở 30°C, tránh tẩy mạnh."],
+    ["Màu sắc: Xanh sáng", "Thành phần: 100% cotton", "Xuất xứ: Việt Nam"]
+  ],
+  "available": true,
+  "actions": { "addToCart": true, "addToWishlist": true }
+},
+{
+  "id": "37",
+  "title": "Quần denim balloon rã phối",
+  "price": "899.000",
+  "currency": "đ",
+  "category": "Quần",
+  "collection": "denim",
+  "tags": ["Quần jeans", "Balloon", "Rã phối"],
+  "images": [
+    "..\\images\\gen-h-Quần Denim Nữ Xanh Navy Rã Phối Form Balloon.jpg",
+    "..\\images\\gen-h-Quần Denim Nữ Xanh Navy Rã Phối Form Balloon1.jpg",
+    "..\\images\\gen-h-Quần Denim Nữ Xanh Navy Rã Phối Form Balloon2.jpg",
+    "..\\images\\gen-h-Quần Denim Nữ Xanh Navy Rã Phối Form Balloon3.jpg"
+  ],
+  "sizes": ["S", "M", "L"],
+  "description": [
+    ["Phóng khoáng – hiện đại"],
+    [
+      "Quần jeans form balloon rộng rãi, phong cách Nhật nhẹ nhàng. Đường rã phối tương phản tạo cấu trúc mềm mại và tăng độ thời trang."
+    ],
+    ["Form balloon", "Cạp vừa", "Đường may nổi tương phản"],
+    ["Giặt nhẹ, tránh phơi trực tiếp dưới nắng."],
+    ["Màu: Navy", "Thành phần: 100% cotton", "Xuất xứ: Việt Nam"]
+  ],
+  "available": true,
+  "actions": { "addToCart": true, "addToWishlist": true }
+},
+{
+  "id": "38",
+  "title": "Quần denim nữ lưng thun ống rộng",
+  "price": "650.000",
+  "currency": "đ",
+  "category": "Quần",
+  "collection": "denim",
+  "tags": ["Quần denim", "Lưng thun", "Ống rộng"],
+  "images": [
+    "..\\images\\gen-h-Quần denim nữ lưng thun.jpg",
+    "..\\images\\gen-h-Quần denim nữ lưng thun1.jpg",
+    "..\\images\\gen-h-Quần denim nữ lưng thun2.jpg",
+    "..\\images\\gen-h-Quần denim nữ lưng thun3.jpg"
+  ],
+  "sizes": ["S", "M", "L", "XL"],
+  "description": [
+    ["Thoải mái – linh hoạt"],
+    [
+      "Quần denim lưng thun siêu thoải mái, phù hợp mặc hằng ngày. Chất vải mềm, nhẹ, giữ form tốt nhưng vẫn dễ vận động."
+    ],
+    ["Lưng thun", "Rút dây", "Ống rộng thoải mái"],
+    ["Giặt máy chế độ nhẹ."],
+    ["Màu: Xanh đậm", "Thành phần: Cotton pha", "Xuất xứ: Việt Nam"]
+  ],
+  "available": true,
+  "actions": { "addToCart": true, "addToWishlist": true }
+},
+{
+  "id": "39",
+  "title": "Áo dệt kim cổ tròn tay ngắn",
+  "price": "499.000",
+  "currency": "đ",
+  "category": "Áo",
+  "collection": "knit",
+  "tags": ["Áo len", "Dệt kim", "Tay ngắn"],
+  "images": [
+    "..\\images\\gen-h-Áo dệt kim cổ tròn tay ngắn.jpg",
+    "..\\images\\gen-h-Áo dệt kim cổ tròn tay ngắn.jpg",
+    "..\\images\\gen-h-Áo dệt kim cổ tròn tay ngắn.jpg",
+    "..\\images\\gen-h-Áo dệt kim cổ tròn tay ngắn.jpg"
+  ],
+  "sizes": ["S", "M", "L"],
+  "description": [
+    ["Nữ tính – tinh tế"],
+    [
+      "Áo len dệt kim cổ tròn viền trắng nhẹ nhàng, mang phong cách preppy hiện đại. Mềm, mát, phù hợp cả mùa xuân – hè."
+    ],
+    ["Form ôm nhẹ", "Viền bo co giãn", "Dệt kim mịn"],
+    ["Giặt tay để giữ form tốt nhất."],
+    ["Màu: Navy", "Chất liệu: Acrylic + Cotton", "Xuất xứ: Việt Nam"]
+  ],
+  "available": true,
+  "actions": { "addToCart": true, "addToWishlist": true }
+},
+{
+  "id": "40",
+  "title": "Áo dệt kim tay dài vặn thừng",
+  "price": "699.000",
+  "currency": "đ",
+  "category": "Áo",
+  "collection": "knit",
+  "tags": ["Áo len", "Dệt kim", "Tay dài", "Vặn thừng"],
+  "images": [
+    "..\\images\\gen-h-Áo dệt kim tay dài nữ vặn thừng.jpg",
+    "..\\images\\gen-h-Áo dệt kim tay dài nữ vặn thừng1.jpg",
+    "..\\images\\gen-h-Áo dệt kim tay dài nữ vặn thừng2.jpg",
+    "..\\images\\gen-h-Áo dệt kim tay dài nữ vặn thừng3.jpg"
+  ],
+  "sizes": ["S", "M", "L"],
+  "description": [
+    ["Ấm áp – thanh lịch"],
+    [
+      "Áo dệt kim vặn thừng cổ tròn, chất len mềm mịn, ấm nhưng không bí. Gam đỏ nổi bật, dễ phối với chân váy hoặc quần jean."
+    ],
+    ["Form ôm nhẹ", "Len đan vặn thừng", "Co giãn tốt"],
+    ["Giặt tay hoặc giặt nhẹ để giữ form."],
+    ["Màu: Đỏ", "Chất liệu: Acrylic + Cotton", "Xuất xứ: Việt Nam"]
+  ],
+  "available": true,
+  "actions": { "addToCart": true, "addToWishlist": true }
+},
+{
+  "id": "41",
+  "title": "Set blazer crop & chân váy xếp ly",
+  "price": "1.299.000",
+  "currency": "đ",
+  "category": "Set đồ",
+  "collection": "skirts",
+  "tags": ["Blazer", "Chân váy xếp ly", "Set nữ"],
+  "images": [
+    "..\\images\\gen-h-Chân váy ngắn nữ xếp ly.jpg",
+    "..\\images\\gen-h-Chân váy ngắn nữ xếp ly1.jpg",
+    "..\\images\\gen-h-Chân váy ngắn nữ xếp ly2.jpg",
+    "..\\images\\gen-h-Chân váy ngắn nữ xếp ly3.jpg"
+  ],
+  "sizes": ["S", "M", "L"],
+  "description": [
+    ["Thanh lịch – hiện đại"],
+    [
+      "Set blazer crop phối cùng chân váy xếp ly mang phong cách hiện đại, cá tính. Phù hợp đi làm, đi học, hoặc dạo phố."
+    ],
+    ["Blazer crop", "Váy xếp ly A-line", "Phối mũi chỉ nổi"],
+    ["Ủi hơi nước để giữ dáng vải."],
+    ["Màu: Xám", "Chất liệu: Polyester + Rayon", "Xuất xứ: Việt Nam"]
+  ],
+  "available": true,
+  "actions": { "addToCart": true, "addToWishlist": true }
+},
+{
+  "id": "42",
+  "title": "Áo khoác có mũ dáng ngắn",
+  "price": "899.000",
+  "currency": "đ",
+  "category": "Áo",
+  "collection": "outerwear",
+  "tags": ["Áo khoác", "Hoodie", "Có mũ", "Dáng ngắn"],
+  "images": [
+    "..\\images\\gen-h-Áo khoác nữ có mũ tay dài.jpg"
+  ],
+  "sizes": ["S", "M", "L", "XL"],
+  "description": [
+    ["Thoải mái – cá tính"],
+    [
+      "Áo khoác có mũ form ngắn, chất liệu mềm mịn, phù hợp mặc hàng ngày. Kiểu dáng basic nhưng hiện đại, dễ phối."
+    ],
+    ["Khóa kéo", "Tay dài bo gấu", "Chất liệu mềm mịn"],
+    ["Giặt nhẹ ở chế độ thấp."],
+    ["Màu: Đen", "Chất liệu: Polyester + Spandex", "Xuất xứ: Việt Nam"]
+  ],
+  "available": true,
+  "actions": { "addToCart": true, "addToWishlist": true }
+},
+{
+  "id": "43",
+  "title": "Chân váy ngắn túi đắp",
+  "price": "699.000",
+  "currency": "đ",
+  "category": "Chân váy",
+  "collection": "skirts",
+  "tags": ["Chân váy ngắn", "Túi đắp"],
+  "images": [
+    "..\\images\\gen-h-Chân váy ngắn nữ túi đắp.jpg",
+    "..\\images\\gen-h-Chân váy ngắn nữ túi đắp1.jpg",
+    "..\\images\\gen-h-Chân váy ngắn nữ túi đắp2.jpg",
+    "..\\images\\gen-h-Chân váy ngắn nữ túi đắp3.jpg"
+  ],
+  "sizes": ["S", "M", "L"],
+  "description": [
+    ["Trẻ trung – hiện đại"],
+    [
+      "Chân váy ngắn dáng A với túi đắp hai bên, tạo điểm nhấn năng động. Phù hợp mặc đi chơi hoặc phối layer với boots."
+    ],
+    ["Túi đắp lớn", "Cạp vừa", "Khóa kéo sau"],
+    ["Giặt nhẹ và ủi ở nhiệt độ thấp."],
+    ["Màu: Kem", "Chất liệu: Polyester + Rayon", "Xuất xứ: Việt Nam"]
+  ],
+  "available": true,
+  "actions": { "addToCart": true, "addToWishlist": true }
+},
+{
+  "id": "44",
+  "title": "Chân váy dài lưng thun trắng",
+  "price": "750.000",
+  "currency": "đ",
+  "category": "Chân váy",
+  "collection": "skirts",
+  "tags": ["Chân váy dài", "Lưng thun", "Trắng"],
+  "images": [
+    "..\\images\\gen-h-Chân váy nữ lưng thun.jpg",
+    "..\\images\\gen-h-Chân váy nữ lưng thun1.jpg",
+    "..\\images\\gen-h-Chân váy nữ lưng thun2.jpg",
+    "..\\images\\gen-h-Chân váy nữ lưng thun3.jpg"
+  ],
+  "sizes": ["S", "M", "L"],
+  "description": [
+    ["Nhẹ nhàng – nữ tính"],
+    [
+      "Chân váy dài chất liệu voan pha cotton nhẹ, hơi xuyên thấu sang trọng. Lưng thun giúp dễ chịu khi mặc cả ngày."
+    ],
+    ["Lưng thun", "Dáng dài", "Xếp rũ mềm"],
+    ["Giặt tay để giữ chất vải mỏng."],
+    ["Màu: Trắng", "Chất liệu: Cotton + Voan", "Xuất xứ: Việt Nam"]
+  ],
+  "available": true,
+  "actions": { "addToCart": true, "addToWishlist": true }
+},
+{
+  "id": "45",
+  "title": "Áo polo Slimme phối viền",
+  "price": "590.000",
+  "currency": "đ",
+  "category": "Áo",
+  "collection": "polo",
+  "tags": ["Polo", "Phối viền", "Basic"],
+  "images": [
+   "..\\images\\gen-h-Áo polo Slimme phối viền.jpg",
+   "..\\images\\gen-h-Áo polo Slimme phối viền1.jpg",
+   "..\\images\\gen-h-Áo polo Slimme phối viền2.jpg",
+   "..\\images\\gen-h-Áo polo Slimme phối viền3.jpg"
+  ],
+  "sizes": ["S", "M", "L", "XL"],
+  "description": [
+    ["Thanh lịch – tối giản"],
+    [
+      "Áo polo form slim thời thượng với viền trắng tương phản ở cổ và tay áo. Chất dệt mịn mát, phù hợp đi làm lẫn đi chơi."
+    ],
+    ["Form slim", "Cổ viền trắng", "Dệt kim thoáng"],
+    ["Giặt nhẹ ở chế độ mát."],
+    ["Màu: Đen", "Chất liệu: Cotton dệt", "Xuất xứ: Việt Nam"]
+  ],
+  "available": true,
+  "actions": { "addToCart": true, "addToWishlist": true }
+},
+{
+  "id": "46",
+  "title": "Áo khoác da sinh thái hiệu ứng bò sát dáng dài",
+  "price": "1.799.000",
+  "currency": "đ",
+  "category": "Áo",
+  "collection": "leather",
+  "tags": [
+    "Áo khoác dài",
+    "Da sinh thái",
+    "Hiệu ứng bò sát",
+    "Thời trang cao cấp"
+  ],
+  "images": [
+    "..\\images\\gen-h-Áo khoác da sinh thái hiệu ứng bò sát.jpg",
+    "..\\images\\gen-h-Áo khoác da sinh thái hiệu ứng bò sát1.jpg"
+  ],
+  "sizes": ["S", "M", "L"],
+  "description": [
+    ["Sang trọng – cá tính"],
+    [
+      "Chiếc áo khoác maxi cổ đứng và vai hơi nhấn này là một tuyên ngôn đích thực. Dáng áo thẳng, hơi thuôn về phía gấu áo, nhưng đường xẻ sâu và xẻ tà bên hông cho phép bạn thoải mái vận động. Kiểu dáng tối giản được cân bằng bởi chất liệu: da giả họa tiết bò sát với màu sắc safari."
+    ],
+    [
+      "Dáng dài thẳng",
+      "Cổ cao dựng",
+      "Hiệu ứng da bò sát",
+      "Xẻ sau tinh tế"
+    ],
+    [
+      "Lý tưởng cho thời tiết ngoài mùa (từ +8 đến +15 °C)",
+      "Có thể mặc trong thời tiết mát mẻ với một lớp áo bổ sung (áo len hoặc áo khoác)",
+      "Không được thiết kế cho nhiệt độ dưới +5 °C nếu không có lớp cách nhiệt"
+    ],
+    [
+      "Màu sắc: Nâu bò",
+      "Chất liệu: Da sinh thái tổng hợp",
+      "Xuất xứ: Thổ Nhĩ Kỳ"
+    ]
+  ],
+  "available": true,
+  "actions": {
+    "addToCart": true,
+    "addToWishlist": true
+  }
+}
+
+]
+
+

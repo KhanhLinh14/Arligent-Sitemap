@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Arligent - Đăng xuất</title>
+		<script>
+			document.addEventListener("DOMContentLoaded", () => {
+				// Clear session data only
+				sessionStorage.removeItem("userRole");
+
+				// Redirect to login page after a short delay
+				setTimeout(() => {
+					window.location.href = "login.html";
+				}, 200);
+			});
+		</script>
+	</head>
+	<body>
+		<p>Logging out...</p>
+	</body>
+</html>

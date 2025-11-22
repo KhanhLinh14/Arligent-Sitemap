@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arligent - Tất cả sản phẩm</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../assest/font/fontawesome/css/all.min.css">
+
+    <style>
+        body {
+            padding-top: 90px; 
+        }
+    </style>
+</head>
+
+<body>
+<div class="container-fluid">
+
+    <!-- HEADER LOAD -->
+    <header></header>
+
+    <div class="main-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar mt-5">
+            <label>Lọc theo loại:</label>
+            <ul id="categoryFilter" class="category-list">
+                <li data-category="">Tất cả</li>
+                <li data-category="accessories">Phụ kiện</li>
+                <li data-category="queen">Arliqueen</li>
+                <li data-category="leather">Da</li>
+                <li data-category="denim">Denim</li>
+                <li data-category="nylon">Nylon</li>
+                <li data-category="Quần">Quần</li>
+                <li data-category="Áo">Áo</li>
+                <li data-category="Áo khoác">Áo khoác</li>
+                <li data-category="Váy">Váy</li>
+                <li data-category="Chân váy">Chân váy</li>
+            </ul>
+
+            <label>Color:</label>
+            <div id="colorFilter" class="color-options">
+                <div class="color-swatch red" data-color="đỏ"></div>
+                <div class="color-swatch blue" data-color="xanh"></div>
+                <div class="color-swatch black" data-color="đen"></div>
+            </div>
+
+            <label>Price Range:</label>
+            <input type="number" id="minPrice" placeholder="Giá thấp nhất đ">
+            <input type="number" id="maxPrice" placeholder="Giá cao nhất đ">
+        </aside>
+
+        <!-- PRODUCT LIST -->
+        <section class="product-section">
+            <div class="py-5">
+
+                <h1 class="mb-4 text-center" id="productList">Product List</h1>
+
+                <div class="d-flex justify-content-center">
+                    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 col-12" id="productGrid">
+                        <!-- render JS -->
+                    </div>
+                </div>
+
+                <div class="text-center mt-4">
+                    <button id="loadMoreBtn" class="btn btn-dark">Load More</button>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <!-- FOOTER LOAD -->
+    <footer class="bg-light py-4"></footer>
+
+</div>
+
+<!-- JS -->
+<script src="../js/jquery-3.7.1.min.js"></script>
+<script src="../js/bootstrap.bundle.min.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/filter.js"></script>
+<!-- load header + footer -->
+<script src="../js/loadComponeents.js"></script>
+<script src="../js/search.js"></script>
+
+
+
+</body>
+</html>

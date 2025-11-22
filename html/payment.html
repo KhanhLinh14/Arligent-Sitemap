@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Arligent - Thanh toán</title>
+		<link rel="stylesheet" href="../css/bootstrap.min.css">
+		<link rel="stylesheet" href="../css/style.css">
+	</head>
+	<body>
+		<div class="container my-5">
+			<h1 class="text-center mb-4">Payment</h1>
+			<div class="row">
+				<!-- Payment Form -->
+				<div class="col-lg-8">
+					<form id="paymentForm">
+						<h3 class="mb-3">Billing Details</h3>
+						<div class="mb-3">
+							<label for="fullName" class="form-label">Full Name</label>
+							<input type="text" class="form-control" id="fullName" placeholder="Enter your full name" required>
+						</div>
+						<div class="mb-3">
+							<label for="email" class="form-label">Email Address</label>
+							<input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+						</div>
+						<div class="mb-3">
+							<label for="address" class="form-label">Address</label>
+							<input type="text" class="form-control" id="address" placeholder="Enter your address" required>
+						</div>
+						<div class="row">
+							<div class="col-md-6 mb-3">
+								<label for="city" class="form-label">City</label>
+								<input type="text" class="form-control" id="city" placeholder="City" required>
+							</div>
+							<div class="col-md-6 mb-3">
+								<label for="zip" class="form-label">Phone</label>
+								<input type="text" class="form-control" id="zip" placeholder="Phone" required>
+							</div>
+						</div>
+
+						<h3 class="mt-4 mb-3">Payment Method</h3>
+						<div class="form-check mb-2">
+							<input class="form-check-input" type="radio" name="paymentMethod" id="creditCard" value="creditCard" checked>
+							<label class="form-check-label" for="creditCard">Credit Card</label>
+						</div>
+						<div class="form-check mb-2">
+							<input class="form-check-input" type="radio" name="paymentMethod" id="tienmat" value="tienmat" checked>
+							<label class="form-check-label" for="creditCard">Thanh toán tiền mặt</label>
+						</div>
+						<div class="form-check mb-2">
+							<input class="form-check-input" type="radio" name="paymentMethod" id="paypal" value="paypal">
+							<label class="form-check-label" for="paypal">PayPal</label>
+						</div>
+						<div class="form-check mb-4">
+							<input class="form-check-input" type="radio" name="paymentMethod" id="bankTransfer" value="bankTransfer">
+							<label class="form-check-label" for="bankTransfer">Bank Transfer</label>
+						</div>
+
+						<button type="submit" class="btn btn-dark w-100" id="paymentButton" disabled>Proceed to Payment</button>
+					</form>
+				</div>
+
+				<!-- Order Summary -->
+				<div class="col-lg-4">
+					<div class="card order-summary">
+						<div class="card-header">
+							<h4>Order Summary</h4>
+						</div>
+						<div class="card-body" id="orderSummary">
+							<!-- Nội dung sẽ được tạo động bằng JavaScript -->
+						</div>
+					</div>
+					<a href="homepage.html" class="btn btn-dark mt-3">Back to home</a>
+
+				</div>
+			</div>
+		</div>
+
+		<script src="../js/bootstrap.bundle.min.js"></script>
+		<script>
+			// Hàm hỗ trợ từ main.js
+			function parsePrice(priceStr) {
+				if (typeof priceStr === 'number') return priceStr;
+				return parseInt(priceStr.replace(/\./g, ''), 10);
+			}
+
+			function formatPrice(number) {
+				return number.toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+			}
+
+			function getCart() {
+				return JSON.parse(localStorage.getItem('cart')) || [];
+			}
+
+			// Hàm hiển thị Order Summary
+			function updateOrderSummary() {
+				const cart = getCart();
+				const orderSummary = document.getElementById('orderSummary');
+				const paymentButton = document.getElementById('paymentButton');
+
+				if (cart.length === 0) {
+					orderSummary.innerHTML = '<p class="empty-cart">Giỏ hàng trống</p>';
+					paymentButton.disabled = true;
+					return;
+				}
+
+				let total = 0;
+				const summaryHTML = cart.map(item => {
+					const itemTotal = parsePrice(item.priceNumber || item.price) * item.quantity;
+					total += itemTotal;
+					return `
+                        <div class="product">
+                            <div class="product-start">
+                                <img src="${item.image}" alt="${item.title}">
+                                <div class="product-desc">
+                                    <p><strong>${item.title}</strong></p>
+                                    <p>Kích cỡ: ${item.size}</p>
+                                    <p>Số lượng: ${item.quantity}</p>
+                                </div>
+                            </div>
+                            <div class="product-price">${formatPrice(itemTotal)} ${item.currency}</div>
+                        </div>
+                    `;
+				}).join('') + `
+                    <hr>
+                    <div class="total">
+                        <span>Total:</span>
+                        <span>${formatPrice(total)} ${cart[0].currency}</span>
+                    </div>
+                `;
+
+				orderSummary.innerHTML = summaryHTML;
+				paymentButton.disabled = false;
+			}
+
+			// Xử lý form thanh toán
+			document.getElementById('paymentForm').addEventListener('submit', function (e) {
+				e.preventDefault();
+				const cart = getCart();
+				if (cart.length === 0) {
+					alert('Giỏ hàng trống! Vui lòng thêm sản phẩm trước khi thanh toán.');
+					return;
+				}
+				// Xóa giỏ hàng sau khi thanh toán (tùy chọn)
+				localStorage.removeItem('cart');
+				updateOrderSummary();
+				alert('Payment processed successfully!');
+			});
+
+			// Khởi tạo Order Summary khi trang tải
+			document.addEventListener('DOMContentLoaded', updateOrderSummary);
+		</script>
+	</body>
+</html>

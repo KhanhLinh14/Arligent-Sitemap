@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Arligent - Chi tiết sản phẩm</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../assest/font/fontawesome/css/all.min.css">
+
+    <style>
+        body { padding-top: 90px; } /* FIX header fixed-top */
+    </style>
+</head>
+
+<body>
+<div class="container-fluid">
+
+    <!-- HEADER LOAD TỰ ĐỘNG -->
+    <header></header>
+
+    <main class="mt-5 pt-4">
+        <div class="row g-5 my-5">
+
+            <!-- ẢNH SẢN PHẨM -->
+            <div class="col-12 col-lg-5">
+                <div class="product-images">
+                    <div class="main-img-wrapper">
+                        <img id="mainImage" src="../images/product11.png" class="main-img" alt="">
+                        <button id="prevArrow" class="arrow left"><i class="fa-solid fa-chevron-left"></i></button>
+                        <button id="nextArrow" class="arrow right"><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                    <div class="thumbs"></div>
+                </div>
+            </div>
+
+            <!-- THÔNG TIN -->
+            <div class="col-12 col-lg-7">
+                <div class="product-details">
+
+                    <h2 class="product-title">Loading...</h2>
+                    <div class="sku">SKU: Loading...</div>
+                    <div class="price">Loading...</div>
+
+                    <div class="size-selector mt-3">
+                        <span class="fw-bold">Kích cỡ</span>
+                        <div class="sizes mt-2"></div>
+                    </div>
+
+                    <ul class="product-description fw-bold mt-4"></ul>
+
+                    <div class="buttons mt-4">
+                        <button class="btn btn-dark cart">Add to cart</button>
+                        <button class="btn btn-outline-dark wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER LOAD TỰ ĐỘNG -->
+    <footer class="bg-light py-4"></footer>
+
+</div>
+
+<!-- JS -->
+<script src="../js/jquery-3.7.1.min.js"></script>
+<script src="../js/bootstrap.bundle.min.js"></script>
+<script src="../js/renderProductDetail.js"></script>
+<script src="../js/main.js"></script>
+
+<!-- LOAD HEADER + FOOTER -->
+<script src="../js/loadComponeents.js"></script>
+
+</body>
+</html>

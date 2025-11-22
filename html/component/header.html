@@ -1,0 +1,116 @@
+<nav id="navBar" class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <div class="container-fluid">
+        <div class="collapse navbar-collapse col-lg-6" id="navbarTogglerDemo02">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="/html/product-list.html">SHOP</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="/html/about-us.html">ABOUT US</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link" href="#" role="button" aria-haspopup="true" aria-expanded="false">
+                        COLLECTIONS
+                    </a>
+
+                    <ul class="dropdown-menu px-3 text-start">
+                        <li><a class="nav-link" href="/html/collection.html?filter=accessories">ACCESSORIES</a></li>
+                        <li><a class="nav-link" href="/html/collection.html?filter=arliqueen">ARLIQUEEN</a></li>
+                        <li><a class="nav-link" href="/html/collection.html?filter=leather">LEATHER</a></li>
+                        <li><a class="nav-link" href="/html/collection.html?filter=denim">DENIM</a></li>
+                        <li><a class="nav-link" href="/html/collection.html?filter=nylon">NYLON</a></li>
+                    </ul>
+                </li>
+
+            </ul>
+        </div>
+
+        <!-- Logo -->
+        <div class="col-lg-2">
+            <a class="navbar-brand me-lg-5 pe-lg-5 brand" href="/html/homepage.html">
+                ARLIGENT<span class="fs-5">&copy;</span>
+            </a>
+        </div>
+
+        <!-- Right Section -->
+        <div class="col-lg-4 d-lg-flex justify-content-end">
+
+            <!-- Search Offcanvas -->
+            <a class="btn" data-bs-toggle="offcanvas" href="#offcanvasSearch">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </a>
+
+            <div class="offcanvas offcanvas-top" id="offcanvasSearch" data-bs-backdrop="false">
+                <div class="offcanvas-body">
+                    <div class="search-container">
+                        <div class="search-field">
+                            <i class="fa fa-magnifying-glass fa-flip-horizontal"></i>
+                            <input id="searchInput" type="search" placeholder="Bạn muốn mua gì?">
+                            <span id="clearBtn" class="clear-btn"><i class="fa-solid fa-times-circle"></i></span>
+                        </div>
+                        <button id="searchCloseBtn" class="btn-close text-reset btn-close-white" data-bs-dismiss="offcanvas"></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cart -->
+            <a class="btn" data-bs-toggle="offcanvas" href="#offcanvasCart">
+                <div class="button-group">
+                    <i class="fa fa-cart-shopping"><span class="counter">0</span></i>
+                </div>
+            </a>
+
+            <div class="offcanvas offcanvas-end" id="offcanvasCart">
+                <div class="offcanvas-header">
+                    <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <h2>Your order</h2>
+                    <p>Giỏ hàng trống</p>
+                </div>
+            </div>
+
+            <!-- Wishlist -->
+            <a class="btn" data-bs-toggle="offcanvas" href="#offcanvasWishlist">
+                <div class="button-group">
+                    <i class="far fa-heart"><span class="counter">0</span></i>
+                </div>
+            </a>
+
+            <div class="offcanvas offcanvas-end" id="offcanvasWishlist">
+                <div class="offcanvas-header">
+                    <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <h2>Favorites</h2>
+                    <p>Danh sách yêu thích trống</p>
+                </div>
+            </div>
+
+            <!-- User Menu -->
+            <div class="btn-group">
+                <a class="btn btn-light" id="triggerId" data-bs-toggle="dropdown">
+                    <i class="fa-solid fa-user"></i>
+                </a>
+
+                <div id="dropdownMenu" class="dropdown-menu dropdown-menu-end">
+                    <a class="dropdown-item" href="/html/login.html">Đăng nhập</a>
+                    <a class="dropdown-item" href="/html/register.html">Đăng ký</a>
+                </div>
+            </div>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarTogglerDemo02">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+        </div>
+    </div>
+</nav>
+
+
+
